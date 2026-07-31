@@ -174,44 +174,8 @@ The trained network predicts review ratings from new user-entered reviews.
 
 ---
 
-## Project Structure
 
-```text
-├── Amazon_reviews_Sentiment_Analysis.ipynb
-├── amazon_reviews.csv
-├── README.md
-```
 
----
-
-## Future Improvements
-
-Some possible enhancements include:
-
-* Hyperparameter tuning
-* Transformer-based models (BERT, RoBERTa)
-* Model comparison using additional evaluation metrics
-* Deployment as a web application using Streamlit or Flask
-* Cross-validation and model optimization
-* Interactive dashboard for review analytics
-
----
-
-## Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-* Natural Language Processing
-* Text preprocessing pipelines
-* Exploratory Data Analysis
-* Feature engineering
-* Class imbalance handling using SMOTE
-* Traditional Machine Learning
-* Deep Learning with TensorFlow/Keras
-* Model evaluation and prediction
-* End-to-end NLP workflow development
-
----
 
 ## Author
 
